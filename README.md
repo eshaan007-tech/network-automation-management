@@ -1,13 +1,42 @@
-# 🛠️ Self-Healing Flask Infrastructure with Ansible
+# 🛠️ Network Automation & Infrastructure Management 
 
 ![Status](https://img.shields.io/badge/Status-Functional-brightgreen)
 ![Docker](https://img.shields.io/badge/Container-Docker-2496ed)
 ![Ansible](https://img.shields.io/badge/Automation-Ansible-ee0000)
 ![Python](https://img.shields.io/badge/Language-Python-3776ab)
 
-This project implements an automated "Self-Healing" pipeline. It features a Python-based monitor that watches a Flask application running in Docker; if the service fails, the system automatically triggers an Ansible playbook to restart the container and extract logs for diagnosis.
+This project aims to automate routine network management operations through programmable workflows. It focuses on reducing manual administrative tasks, improving network visibility, and providing a structured approach to network monitoring and configuration management.
 
 ---
+ ## Objectives
+
+- Automate routine network configuration and management tasks.
+- Monitor network device availability and connectivity.
+- Identify connectivity issues and collect diagnostic information.
+- Execute predefined network troubleshooting workflows.
+- Maintain logs of network operations and configuration changes.
+
+## Key Features
+
+### Network Monitoring
+- Monitor network device availability.
+- Perform periodic connectivity checks.
+- Identify unreachable devices and network failures.
+
+### Configuration Automation
+- Automate repetitive network configuration tasks.
+- Execute predefined configuration workflows.
+- Simplify network device administration.
+
+### Network Diagnostics
+- Collect device status and interface information.
+- Retrieve diagnostic outputs for troubleshooting.
+- Maintain logs of network events and failures.
+
+### Infrastructure Management
+- Organize network devices and configurations.
+- Standardize routine administrative operations.
+- Improve consistency across network infrastructure.
 
 ## 🏗️ Architecture Overview
 
